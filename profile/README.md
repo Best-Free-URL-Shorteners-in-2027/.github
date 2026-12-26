@@ -11,7 +11,7 @@ Need a free URL shortener? This guide compares nine free plans by monthly links,
 
 | What you need | Tool to compare |
 |---|---|
-| Short links, QR codes, landing pages and lead capture in one account | [Trimlink](https://trimlink.ai/) (the publisher's product; see disclosure) |
+| Short links, QR codes, landing pages and lead capture in one account | [Trimlink](https://trimlink.ai/)|
 | No monthly cap on links or clicks | [ShortPen](https://shortpen.com/) |
 | Five of your own domains | [Short.io](https://short.io/) |
 | Three domains with virus scanning | [Replug](https://replug.io/) |
@@ -117,23 +117,17 @@ Your free allowance each month:
 
 Create short links using your own branded domain, customize the URL ending and update the destination whenever needed. You can also track clicks and manage your links from one dashboard.
 
-![Trimlink short link creation dashboard](https://trimlink.ai/assets/animations/step-1/trimlink-metadata-overlay.webp)
-
 [Learn how to create a short link](https://trimlink.ai/features/short-url-generator)
 
 #### Generate a QR Code
 
 Turn your links into QR codes for menus, packaging, posters and marketing materials. Customize your QR code and track scans to understand how people interact with your campaigns.
 
-![Trimlink QR code generator dashboard](https://trimlink.ai/assets/animations/step-6/images/01-create-link.webp)
-
 [Read about QR codes for branded campaigns](https://trimlink.ai/features/qr-code-generator)
 
 #### View Click Analytics
 
 See how people interact with your short links and QR codes. Track clicks and scans, including available location, device, browser and traffic-source data, from one analytics dashboard.
-
-![Trimlink click analytics dashboard](https://trimlink.ai/assets/images/section/Analytics-Demo.webp)
 
 [Compare link tracking tools and analytics features](https://trimlink.ai/features/ai-powered-analytics)
 
